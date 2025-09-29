@@ -291,7 +291,7 @@ function checkout() {
   const ongkir = 10000;
   const total = subtotal + ongkir;
 
-  let message = "*🍡 PESANAN MOCHI HEAVEN*\n\n";
+  let message = "*🍡 PESANAN YUMMY MOCHI*\n\n";
   message += "*Detail Pesanan:*\n";
   message += "━━━━━━━━━━━━━━━━━━\n";
 
@@ -308,10 +308,10 @@ function checkout() {
   message += `Subtotal: Rp ${subtotal.toLocaleString("id-ID")}\n`;
   message += `Ongkir: Rp ${ongkir.toLocaleString("id-ID")}\n`;
   message += `*Total: Rp ${total.toLocaleString("id-ID")}*\n\n`;
-  message += "_Terima kasih telah berbelanja di Mochi Heaven!_ 🍡✨";
+  message += "_Terima kasih telah berbelanja di Yummy Mochi!_ 🍡✨";
 
   const encodedMessage = encodeURIComponent(message);
-  const phoneNumber = "6283818706259"; // GANTI DENGAN NOMOR WA ANDA
+  const phoneNumber = "623141979460"; // GANTI DENGAN NOMOR WA ANDA
   const waURL = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
 
   window.open(waURL, "_blank");

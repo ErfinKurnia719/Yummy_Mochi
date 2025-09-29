@@ -1,55 +1,66 @@
 <!DOCTYPE html>
 <html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Yummy Mochi - Premium Japanese Mochi</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <!-- Header -->
     <header>
-        <div class="header-content">
-            <div class="logo">🍡 Yummy_Mochi</div>
-            <div class="cart-icon" onclick="toggleCart()">
-                🛒 Keranjang
-                <span class="cart-badge" id="cartBadge">0</span>
-            </div>
+      <div class="header-content">
+        <div class="logo">🍡 Yummy_Mochi</div>
+        <div class="cart-icon" onclick="toggleCart()">
+          🛒 Keranjang
+          <span class="cart-badge" id="cartBadge">0</span>
         </div>
+      </div>
     </header>
 
     <!-- Hero Section -->
     <section class="hero">
-        <h1>Selamat Datang di Yummy Mochi </h1>
-        <p>Nikmati kelezatan mochi premium buatan tangan dengan bahan berkualitas terbaik</p>
-        <a href="#products" class="hero-btn">Lihat Menu</a>
+      <h1>Selamat Datang di Yummy Mochi</h1>
+      <p>
+        Nikmati kelezatan mochi premium buatan tangan dengan bahan berkualitas
+        terbaik
+      </p>
+      <a href="#products" class="hero-btn">Lihat Menu</a>
     </section>
 
     <!-- Products Section -->
     <div class="container">
-        <h2 class="section-title" id="products">Menu Mochi Kami</h2>
-        
-        <!-- Category Filter -->
-        <div class="category-filter">
-            <button class="category-btn active" onclick="filterCategory('all')">Semua</button>
-            <button class="category-btn" onclick="filterCategory('klasik')">Klasik</button>
-            <button class="category-btn" onclick="filterCategory('premium')">Premium</button>
-            <button class="category-btn" onclick="filterCategory('fusion')">Fusion</button>
-        </div>
+      <h2 class="section-title" id="products">Menu Mochi Kami</h2>
 
-        <!-- Product Grid -->
-        <div class="product-grid" id="productGrid"></div>
+      <!-- Category Filter -->
+      <div class="category-filter">
+        <button class="category-btn active" onclick="filterCategory('all')">
+          Semua
+        </button>
+        <button class="category-btn" onclick="filterCategory('klasik')">
+          Klasik
+        </button>
+        <button class="category-btn" onclick="filterCategory('premium')">
+          Premium
+        </button>
+        <button class="category-btn" onclick="filterCategory('fusion')">
+          Fusion
+        </button>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="product-grid" id="productGrid"></div>
     </div>
 
     <!-- Cart Modal -->
     <div class="modal" id="cartModal">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h2>🛒 Keranjang Belanja</h2>
-                <button class="close-btn" onclick="toggleCart()">×</button>
-            </div>
-            <div class="modal-body" id="cartBody"></div>
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>🛒 Keranjang Belanja</h2>
+          <button class="close-btn" onclick="toggleCart()">×</button>
         </div>
+        <div class="modal-body" id="cartBody"></div>
+      </div>
     </div>
 
     <!-- Toast Notification -->
@@ -57,31 +68,34 @@
 
     <!-- Footer -->
     <footer>
-        <div class="footer-content">
-            <div class="footer-section">
-                <h3>Tentang Kami</h3>
-                <p>Mochi Heaven menyediakan mochi premium dengan cita rasa autentik Jepang dan sentuhan lokal yang istimewa.</p>
-            </div>
-            <div class="footer-section">
-                <h3>Kontak</h3>
-                <p>📱 WhatsApp: 0812-3456-7890</p>
-                <p>📧 Email: hello@mochiheaven.com</p>
-                <p>📍 Jakarta, Indonesia</p>
-            </div>
-            <div class="footer-section">
-                <h3>Ikuti Kami</h3>
-                <div class="social-icons">
-                    <a href="#" class="social-icon">f</a>
-                    <a href="#" class="social-icon">ig</a>
-                    <a href="#" class="social-icon">tw</a>
-                </div>
-            </div>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Tentang Kami</h3>
+          <p>
+            Yummy Mochi menyediakan mochi premium dengan cita rasa autentik
+            Jepang dan sentuhan lokal yang istimewa.
+          </p>
         </div>
-        <div class="copyright">
-            &copy; 2025 Mochi Heaven. All Rights Reserved.
+        <div class="footer-section">
+          <h3>Kontak</h3>
+          <p>📱 WhatsApp: 0831-4197-9460</p>
+          <p>📧 Email: hello@YummyMochi.com</p>
+          <p>📍 Purwakarta, Indonesia</p>
         </div>
+        <div class="footer-section">
+          <h3>Ikuti Kami</h3>
+          <div class="social-icons">
+            <a href="#" class="social-icon">wa</a>
+            <a href="#" class="social-icon">ig</a>
+            <a href="#" class="social-icon">fb</a>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        &copy; 2025 Yummy Mochi By Wini Indriani. All Rights Reserved.
+      </div>
     </footer>
 
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
