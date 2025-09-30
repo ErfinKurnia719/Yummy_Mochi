@@ -26,9 +26,9 @@ const products = [
     category: "premium",
     description: "Mochi dengan isian coklat Belgium yang meleleh di mulut",
     price: 20000,
-    image: "https://images.unsplash.com/photo-1606312619070-d48b4cbc5bf0?w=400",
+    image: "images/1.jpeg",
     rating: 5,
-    badge: "Premium",
+    badge: "imut",
   },
   {
     id: 4,
@@ -36,8 +36,9 @@ const products = [
     category: "klasik",
     description: "Mochi klasik dengan isian krim vanilla yang lembut",
     price: 15000,
-    image: "https://images.unsplash.com/photo-1587241321921-91a834d82ffc?w=400",
+    image: "images/2.jpeg",
     rating: 4,
+    badge: "mancrit",
   },
   {
     id: 5,
@@ -45,8 +46,9 @@ const products = [
     category: "klasik",
     description: "Mochi tradisional dengan isian kacang merah manis Jepang",
     price: 16000,
-    image: "https://images.unsplash.com/photo-1601970484935-8b44e0d5a6e2?w=400",
+    image: "images/3.jpeg",
     rating: 5,
+    badge: "beautiful",
   },
   {
     id: 6,
@@ -73,9 +75,9 @@ const products = [
     category: "fusion",
     description: "Mochi dengan isian durian asli yang legit dan manis",
     price: 25000,
-    image: "https://images.unsplash.com/photo-1541599468348-e96984315921?w=400",
+    image: "images/8.jpeg",
     rating: 4,
-    badge: "Exclusive",
+    badge: "cantik",
   },
   {
     id: 9,
@@ -83,8 +85,9 @@ const products = [
     category: "premium",
     description: "Mochi dengan isian wijen hitam yang gurih dan manis",
     price: 21000,
-    image: "https://images.unsplash.com/photo-1562273138-f46be4ebdf33?w=400",
+    image: "images/4.jpeg",
     rating: 5,
+    badge:"lutcu"
   },
 ];
 
@@ -311,7 +314,7 @@ function checkout() {
   message += "_Terima kasih telah berbelanja di Yummy Mochi!_ 🍡✨";
 
   const encodedMessage = encodeURIComponent(message);
-  const phoneNumber = "623141979460"; // GANTI DENGAN NOMOR WA ANDA
+  const phoneNumber = "6283141979460"; // GANTI DENGAN NOMOR WA ANDA
   const waURL = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
 
   window.open(waURL, "_blank");
